@@ -1,0 +1,32 @@
+<svg width="360" height="640" viewBox="0 0 360 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_514_3126)">
+<rect width="360" height="640" fill="url(#paint0_linear_514_3126)"/>
+<rect width="360" height="640" fill="url(#paint1_linear_514_3126)"/>
+<g filter="url(#filter0_f_514_3126)">
+<ellipse cx="133.785" cy="448.463" rx="420.5" ry="71.5" transform="rotate(-38.4474 133.785 448.463)" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_514_3126" x="-298.568" y="81.0128" width="864.707" height="734.9" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_514_3126"/>
+</filter>
+<linearGradient id="paint0_linear_514_3126" x1="180" y1="0" x2="180" y2="640" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFBFFA"/>
+<stop offset="1" stop-color="#FFECFE"/>
+</linearGradient>
+<linearGradient id="paint1_linear_514_3126" x1="-147.5" y1="-291" x2="583.5" y2="1005" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7600FD"/>
+<stop offset="0.064652" stop-color="#C87DD1"/>
+<stop offset="0.205148" stop-color="#450093"/>
+<stop offset="0.404385" stop-color="#8E24FF"/>
+<stop offset="0.490213" stop-color="#F5A6FF"/>
+<stop offset="0.667257" stop-color="#8800FF"/>
+<stop offset="1" stop-color="#26005C"/>
+</linearGradient>
+<clipPath id="clip0_514_3126">
+<rect width="360" height="640" fill="white"/>
+</clipPath>
+</defs>
+</svg>

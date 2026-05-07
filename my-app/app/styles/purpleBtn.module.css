@@ -1,0 +1,15 @@
+.button{
+    background: #B546FF33;
+    color:var(--white);
+    border:2px var(--white) solid;
+    border-radius: 12px;
+    padding: 16px 24px;
+    box-shadow: 0px 4px 10px 0px #2D006F66;
+    min-width: 240px;
+}
+.button:hover{
+    background: #30005133;
+}
+.button:active {
+    transform: scale(0.98); 
+  }
